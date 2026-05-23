@@ -1,0 +1,46 @@
+HEALTHCARE CODING VALIDATION GUIDELINES
+
+Policy ID: CODE-014
+Department: Medical Coding Compliance
+Effective Date: January 2026
+
+Overview:
+Accurate diagnosis and procedure coding is required for payer reimbursement, clinical justification, and regulatory compliance.
+
+Diagnosis Coding Rules:
+
+1. Every claim must contain at least one valid diagnosis code.
+2. Diagnosis codes must support medical necessity for billed procedures.
+3. Incomplete or invalid ICD codes may trigger denial review.
+4. Chronic conditions should be documented consistently across visits.
+5. Diagnosis sequencing must follow payer submission standards.
+
+Procedure Coding Rules:
+
+1. CPT and HCPCS procedure codes must align with diagnosis codes.
+2. Invalid CPT/ICD combinations may result in denial or manual audit.
+3. Modifier usage must accurately reflect procedure circumstances.
+4. Duplicate procedure billing is prohibited unless explicitly documented.
+
+High-Risk Coding Scenarios:
+
+* Mismatch between diagnosis and procedure
+* Excessive modifier usage
+* Unsupported medical necessity
+* Repeated billing corrections
+* Unbundling of services
+* Duplicate claims within review period
+
+Validation Rules:
+Claims should be flagged for manual review when:
+
+* Diagnosis code is missing
+* CPT code is invalid
+* Modifier count exceeds payer thresholds
+* Procedure category conflicts with provider specialty
+
+Compliance Requirements:
+Coding teams must maintain coding accuracy above organizational compliance thresholds.
+
+Audit Controls:
+All coding corrections must be tracked and version-controlled for healthcare audit readiness.

@@ -1,0 +1,47 @@
+HEALTHCARE CLAIM SUBMISSION POLICY
+
+Policy ID: CLAIM-021
+Department: Revenue Cycle Operations
+Effective Date: January 2026
+
+Overview:
+Claims must be submitted according to payer filing timelines, eligibility requirements, and documentation standards to ensure reimbursement accuracy and operational efficiency.
+
+Timely Filing Requirements:
+
+1. Claims must be submitted within 90 calendar days from the date of service.
+2. Corrected claims must be resubmitted within payer correction windows.
+3. Late claims may be denied automatically without appeal eligibility.
+
+Eligibility Verification:
+
+1. Patient eligibility must be verified before claim submission.
+2. Claims submitted for inactive members may be denied.
+3. Coverage verification logs must be retained for audit review.
+
+Provider Requirements:
+
+1. National Provider Identifier (NPI) must be valid and active.
+2. Out-of-network providers may require additional review.
+3. Providers with elevated denial history may be assigned enhanced monitoring.
+
+Financial Review Rules:
+Claims may be flagged for manual review when:
+
+* Billed amount significantly exceeds historical averages
+* High-cost procedures lack supporting documentation
+* Repeated high-dollar claims are submitted within short intervals
+* Copay or deductible calculations appear inconsistent
+
+Duplicate Claim Detection:
+Duplicate claims may be denied when:
+
+* Same patient, provider, and procedure are submitted multiple times
+* Claims are resubmitted without correction indicators
+* Service dates overlap existing approved claims
+
+Operational Monitoring:
+Claims teams should proactively identify high-risk submissions before payer transmission to reduce downstream denials and appeal costs.
+
+Audit and Compliance:
+All claim submission workflows must support audit traceability, operational logging, and regulatory compliance reporting.

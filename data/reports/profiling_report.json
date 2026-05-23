@@ -1,0 +1,44 @@
+{
+  "claims": {
+    "row_count": 1000,
+    "duplicate_rows": 0,
+    "missing_values": {
+      "diagnosis_code": {
+        "count": 307,
+        "pct": 30.7
+      },
+      "procedure_code": {
+        "count": 241,
+        "pct": 24.1
+      },
+      "billed_amount": {
+        "count": 343,
+        "pct": 34.3
+      }
+    },
+    "columns_with_missing": 3
+  },
+  "provider": {
+    "row_count": 21,
+    "duplicate_rows": 0,
+    "missing_values": {
+      "location": {
+        "count": 4,
+        "pct": 19.0
+      }
+    },
+    "columns_with_missing": 1
+  },
+  "diagnosis": {
+    "row_count": 6,
+    "duplicate_rows": 0,
+    "missing_values": {},
+    "columns_with_missing": 0
+  },
+  "cost": {
+    "row_count": 6,
+    "duplicate_rows": 0,
+    "missing_values": {},
+    "columns_with_missing": 0
+  }
+}

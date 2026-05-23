@@ -1,0 +1,211 @@
+{
+  "generated_at": "2026-05-19T09:37:49.787346",
+  "total_claims": 10,
+  "risk_summary": {
+    "HIGH": 2,
+    "MEDIUM": 8,
+    "LOW": 0
+  },
+  "explanations": [
+    {
+      "claim_id": "C0001",
+      "denial_probability": 0.6021,
+      "risk_level": "MEDIUM",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.806)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity",
+        "Claim age is approaching payer timely filing deadline"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.80563,
+        "deductible_amount": 0.49331,
+        "diagnosis_code_count": -0.42063,
+        "has_auth_warning": -0.32592,
+        "has_coding_warning": -0.27762
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.783179"
+    },
+    {
+      "claim_id": "C0002",
+      "denial_probability": 0.6389,
+      "risk_level": "MEDIUM",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.856)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Claim age is approaching payer timely filing deadline",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.85646,
+        "deductible_amount": 0.48161,
+        "diagnosis_code_count": -0.44253,
+        "has_auth_warning": -0.32616,
+        "has_coding_warning": -0.30595
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.783780"
+    },
+    {
+      "claim_id": "C0003",
+      "denial_probability": 0.6021,
+      "risk_level": "MEDIUM",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.806)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity",
+        "Claim age is approaching payer timely filing deadline"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.80563,
+        "deductible_amount": 0.49331,
+        "diagnosis_code_count": -0.42063,
+        "has_auth_warning": -0.32592,
+        "has_coding_warning": -0.27762
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.784146"
+    },
+    {
+      "claim_id": "C0004",
+      "denial_probability": 0.6021,
+      "risk_level": "MEDIUM",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.806)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity",
+        "Claim age is approaching payer timely filing deadline"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.80563,
+        "deductible_amount": 0.49331,
+        "diagnosis_code_count": -0.42063,
+        "has_auth_warning": -0.32592,
+        "has_coding_warning": -0.27762
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.784504"
+    },
+    {
+      "claim_id": "C0005",
+      "denial_probability": 0.6664,
+      "risk_level": "HIGH",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.760)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity",
+        "Billed amount is unusually high relative to the allowed amount benchmark"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.76003,
+        "deductible_amount": 0.51929,
+        "diagnosis_code_count": -0.41726,
+        "has_auth_warning": -0.32699,
+        "has_coding_warning": -0.28066
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.784806"
+    },
+    {
+      "claim_id": "C0006",
+      "denial_probability": 0.6021,
+      "risk_level": "MEDIUM",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.806)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity",
+        "Claim age is approaching payer timely filing deadline"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.80563,
+        "deductible_amount": 0.49331,
+        "diagnosis_code_count": -0.42063,
+        "has_auth_warning": -0.32592,
+        "has_coding_warning": -0.27762
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.785100"
+    },
+    {
+      "claim_id": "C0007",
+      "denial_probability": 0.6021,
+      "risk_level": "MEDIUM",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.806)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity",
+        "Claim age is approaching payer timely filing deadline"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.80563,
+        "deductible_amount": 0.49331,
+        "diagnosis_code_count": -0.42063,
+        "has_auth_warning": -0.32592,
+        "has_coding_warning": -0.27762
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.785424"
+    },
+    {
+      "claim_id": "C0008",
+      "denial_probability": 0.667,
+      "risk_level": "HIGH",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.866)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Claim age is approaching payer timely filing deadline",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.8661,
+        "deductible_amount": 0.58001,
+        "diagnosis_code_count": -0.38956,
+        "has_auth_warning": -0.29301,
+        "has_coding_warning": -0.24444
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.785726"
+    },
+    {
+      "claim_id": "C0009",
+      "denial_probability": 0.6021,
+      "risk_level": "MEDIUM",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.806)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity",
+        "Claim age is approaching payer timely filing deadline"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.80563,
+        "deductible_amount": 0.49331,
+        "diagnosis_code_count": -0.42063,
+        "has_auth_warning": -0.32592,
+        "has_coding_warning": -0.27762
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.786019"
+    },
+    {
+      "claim_id": "C0010",
+      "denial_probability": 0.6481,
+      "risk_level": "MEDIUM",
+      "top_risk_factors": [
+        "Feature 'copay_amount' contributed to elevated denial risk (SHAP: 0.785)",
+        "High deductible amount may indicate patient cost-sharing complexity",
+        "Unusual number of modifiers \u2014 verify medical necessity documentation",
+        "Diagnosis code is missing or incomplete \u2014 required for medical necessity",
+        "Claim age is approaching payer timely filing deadline"
+      ],
+      "shap_feature_scores": {
+        "copay_amount": 0.78495,
+        "deductible_amount": 0.47707,
+        "diagnosis_code_count": -0.41337,
+        "has_auth_warning": -0.32434,
+        "has_coding_warning": -0.28651
+      },
+      "explanation_timestamp": "2026-05-19T09:37:49.786357"
+    }
+  ]
+}

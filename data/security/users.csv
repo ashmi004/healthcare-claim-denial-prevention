@@ -1,0 +1,6 @@
+username,password,role,department
+admin_01,admin123,ADMIN,Operations
+analyst_01,analyst123,ANALYST,Claims
+analyst_02,analyst456,ANALYST,Claims
+auditor_01,auditor123,AUDITOR,Compliance
+provider_01,provider123,PROVIDER,External

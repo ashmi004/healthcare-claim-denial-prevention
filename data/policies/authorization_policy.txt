@@ -1,0 +1,48 @@
+HEALTHCARE PRIOR AUTHORIZATION POLICY
+
+Policy ID: AUTH-001
+Department: Utilization Management
+Effective Date: January 2026
+
+Overview:
+Prior authorization is required for selected healthcare services, procedures, imaging studies, and inpatient admissions to ensure medical necessity and payer compliance.
+
+Services Requiring Prior Authorization:
+
+* MRI procedures
+* CT scans
+* PET scans
+* Inpatient surgical procedures
+* Specialty drug administration
+* Durable medical equipment exceeding policy thresholds
+* Elective admissions
+* Out-of-network specialist referrals
+
+Authorization Requirements:
+
+1. Authorization must be obtained before the date of service.
+2. Authorization numbers must be attached to claims during submission.
+3. Missing authorization identifiers may result in automatic denial.
+4. Emergency services are exempt from prior authorization review.
+5. Retroactive authorization requests require medical director approval.
+
+Denial Conditions:
+Claims may be denied under the following circumstances:
+
+* Missing authorization number
+* Expired authorization
+* Authorization does not match billed procedure
+* Service exceeds authorized units
+* Non-covered service submitted without review
+
+Operational Review Rules:
+
+* High-cost imaging claims must undergo utilization review.
+* Repeated authorization failures increase provider denial risk scores.
+* Providers with elevated denial history may require enhanced documentation review.
+
+Compliance Notes:
+Claims teams must verify authorization status before final submission to reduce preventable denials and reimbursement delays.
+
+Audit Requirements:
+All authorization-related actions must be logged for audit traceability and compliance review.
